@@ -1,0 +1,18 @@
+{
+  "title": "presto-recipes: membership, curator decisions and reconstruction bundles of the Presto2k and Presto12k compilations",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "McKay, Nicholas P.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    }
+  ],
+  "license": "MIT",
+  "description": "<p>Code and configuration that compute the membership of the Presto2k (version 0.3.0) and Presto12k (version 0.2.0) compilations from LiPDverse, the curator admission, exclusion and duplicate decisions they reuse, and the workflow that packages the reconstruction bundles (released on GitHub as pools-2026-11-17b-0_2_0, pools-2026-11-17b-0_2_0b and pools-2026-11-17b-presto12k-0_2_0). These files accompany McKay et al., Presto: open, interactive and reproducible paleoclimate reconstructions (submitted to Climate of the Past).</p>",
+  "keywords": [
+    "paleoclimate",
+    "Presto",
+    "LiPDverse",
+    "compilation"
+  ]
+}
