@@ -8,10 +8,10 @@ committing `query_params.json` last triggers the workflow.
 
 | Run | Template | Pool | Config |
 |---|---|---|---|
-| presto-LMR | DaveEdge1/LMR2 (to be paleopresto/presto-LMR) | pages2k2017 | `lmr_configs.yml` here: PReSto2k class-based seasonality, annual records |
-| presto-BayGMST | DaveEdge1/presto-BayGMST | pages2k2017 | `user_config.yml` here (LASSO, 1-2000 CE) |
-| presto-HoloceneDA | DaveEdge1/presto-holocene_da | temp12k | template default (Erb et al. 2022 settings) |
-| presto-Temp12k | presto-Temp12k_Composites (trial) | temp12k | template default (5 methods, nens 500) |
+| presto-LMR | paleopresto/presto-2k-DA | pages2k2017 | `lmr_configs.yml` here: PReSto2k class-based seasonality, annual records |
+| presto-BayGMST | paleopresto/presto-2k-BayGMST | pages2k2017 | `user_config.yml` here (LASSO, 1-2000 CE) |
+| presto-HoloceneDA | paleopresto/presto-12k-DA | temp12k | template default (Erb et al. 2022 settings) |
+| presto-Temp12k | paleopresto/presto-12k-MultiMethod (trial) | temp12k | template default (5 methods, nens 500) |
 
 The templates accept `mode: bundle` on their `pool-bundles` branches, through
 `.github/actions/fetch-pool` in this repo.
